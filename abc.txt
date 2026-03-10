@@ -1,0 +1,10 @@
+<<<<<<< HEAD
+hello this is first file
+
+
+this is the third change
+=======
+hello this is first file.
+
+this is the first change
+>>>>>>> gemini
